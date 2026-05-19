@@ -1,0 +1,46 @@
+body{
+  background: aqua;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  font-family:Arial;
+}
+
+.todo-container{
+  background:lightcoral ;
+  padding:30px;
+  border-radius:10px;
+  width:350px;
+  color:white;
+}
+
+.input-section{
+  display:flex;
+  gap:10px;
+}
+
+input{
+  flex:1;
+  padding:10px;
+  font-size:16px;
+}
+
+button{
+  padding:10px 15px;
+  cursor:pointer;
+  border:none;
+  border-radius:5px;
+}
+
+li{
+  background:violet;
+  margin-top:10px;
+  padding:10px;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  border-radius:5px;
+}
